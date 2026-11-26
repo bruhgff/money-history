@@ -32,7 +32,7 @@ record of your expenses. It is also possible to consult a history of them, and r
 ## How to Run
 1. Clone the repository:
    ```bash
-   git clone https://github.com/bruhgff/money-history.git
+   git clone https:[//github.com/bruhgff/money-history.git](https://github.com/bruhgff/money-history)
    ```
 2. Open the project in IntelliJ IDEA (or your preferred Java IDE)
 3. Run `Main.java` to start the console application
